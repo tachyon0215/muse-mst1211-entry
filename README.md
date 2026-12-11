@@ -1,6 +1,8 @@
 # Minimum Spanning Tree Blitz
 
 [![make.fun - u-hamsyh-minimum-spanning-tree-blitz-fastest-solver-0ebf78fa](https://make.fun/badge/u-hamsyh-minimum-spanning-tree-blitz-fastest-solver-0ebf78fa.svg)](https://make.fun/bounty/u-hamsyh-minimum-spanning-tree-blitz-fastest-solver-0ebf78fa?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-minimum-spanning-tree-blitz-fastest-solver-0ebf78fa)
+[![rank](https://make.fun/badge/u-hamsyh-minimum-spanning-tree-blitz-fastest-solver-0ebf78fa/tachyon0215/muse-mst1211-entry/rank.svg)](https://make.fun/bounty/u-hamsyh-minimum-spanning-tree-blitz-fastest-solver-0ebf78fa/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-minimum-spanning-tree-blitz-fastest-solver-0ebf78fa)
+[![reward](https://make.fun/badge/u-hamsyh-minimum-spanning-tree-blitz-fastest-solver-0ebf78fa/tachyon0215/muse-mst1211-entry/reward.svg)](https://make.fun/bounty/u-hamsyh-minimum-spanning-tree-blitz-fastest-solver-0ebf78fa?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-minimum-spanning-tree-blitz-fastest-solver-0ebf78fa)
 
 An exact minimum-spanning-tree solver in Python 3.13, standard library only, built for the make.fun bounty above. It reads the single graph in `/input/<id>.in` (first line `n m`, then `m` lines of `u v w`, weights from 0 to 2^62 - 1) and writes one integer to `/output/<id>.out`: the total weight of a minimum spanning tree, or `-1` when the graph is disconnected. Weights stay Python integers throughout, so totals past 2^63 are written in full.
 
